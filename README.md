@@ -1,4 +1,4 @@
-# studious
+# epam
 
 The realme GT Neo2 5G (codenamed _"bitra"_) is a high-end smartphone from realme. It was announced and released in September 2021.
 
